@@ -1,0 +1,662 @@
+{
+  "heading": "select a topic",
+  "topics": [
+    {
+      "heading": "Syllables",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Which word has an open first syllable?",
+          "options": [
+            {
+              "text": "table",
+              "sound": "./assests/sounds/qasounds/table.mp3"
+            },
+            {
+              "text": "button",
+              "sound": "./assests/sounds/qasounds/button.mp3"
+            },
+            {
+              "text": "rabbit",
+              "sound": "./assests/sounds/qasounds/rabbit.mp3"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 2,
+          "question": "Hear the word: <br> Does it have a closed syllable or an open syllable?",
+          "questionSound": "./assests/sounds/qasounds/she.mp3",
+          "options": [
+            {
+              "text": "Closed"
+            },
+            {
+              "text": "Open"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 3,
+          "question": "Hear the word:<br> Does it have a closed syllable or an open syllable?",
+          "questionSound": "./assests/sounds/qasounds/mud.mp3",
+          "options": [
+            {
+              "text": "Closed"
+            },
+            {
+              "text": "Open"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 4,
+          "question": "Hear the word:<br> Does it have a closed syllable or an open syllable?",
+          "questionSound": "./assests/sounds/qasounds/hit.mp3",
+          "options": [
+            {
+              "text": "Closed"
+            },
+            {
+              "text": "Open"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 5,
+          "question": "Which word has 2 syllables?",
+          "options": [
+            {
+              "text": "elephant",
+              "sound": "./assests/sounds/qasounds/elephant.mp3"
+            },
+            {
+              "text": "window",
+              "sound": "./assests/sounds/qasounds/window.mp3"
+            },
+            {
+              "text": "alligator",
+              "sound": "./assests/sounds/qasounds/alligator.mp3"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+      
+    },
+    {
+      "heading": "Short and long (a and e) vowel sounds",
+      "questions": [
+        {
+          "questionNo": 6,
+          "question": "Hear the word: (Vowel: e).<br> It has a _______ vowel sound.",
+          "questionSound": "./assests/sounds/qasounds/reheat.mp3",
+          "options": [
+            {
+              "text": "Short"
+            },
+            {
+              "text": "Long"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 7,
+          "question": "Which word has a short \"a\" sound?",
+          "options": [
+            {
+              "text": "Late",
+              "sound": "./assests/sounds/qasounds/late.mp3"
+            },
+            {
+              "text": "Map",
+              "sound": "./assests/sounds/qasounds/map.mp3"
+            },
+            {
+              "text": "Sake",
+              "sound": "./assests/sounds/qasounds/sake.mp3"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 8,
+          "question": "Hear the word:  (Vowel: a). <br>It has a _______ vowel sound.",
+          "questionSound": "./assests/sounds/qasounds/satisfied.mp3",
+          "options": [
+            {
+              "text": "Short"
+            },
+            {
+              "text": "Long"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 9,
+          "question": "Hear the word:<br> What kind of vowel sound does the first 'e' make?",
+          "questionSound": "./assests/sounds/qasounds/release.mp3",
+          "options": [
+            {
+              "text": "Long"
+            },
+            {
+              "text": "Short"
+            },
+            {
+              "text": "Silent"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 10,
+          "question": "Hear the word:<br> What kind of vowel sound does the 'a' make in the second syllable?",
+          "questionSound": "./assests/sounds/qasounds/parade.mp3",
+          "options": [
+            {
+              "text": "Long"
+            },
+            {
+              "text": "Short"
+            },
+            {
+              "text": "Silent"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+      
+    },
+    {
+      "heading": "Long vowel (i, o, u) sounds",
+      "questions": [
+        {
+          "questionNo": 11,
+          "question": "Which word has a long \"i\" sound?",
+          "options": [
+            {
+              "text": "bright",
+              "sound": "./assests/sounds/qasounds/bright.mp3"
+            },
+            {
+              "text": "brick",
+              "sound": "./assests/sounds/qasounds/brick.mp3"
+            },
+            {
+              "text": "bring",
+              "sound": "./assests/sounds/qasounds/bring.mp3"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 12,
+          "question": "Which word has a long \"u\" sound from the \"ui\" pattern?",
+          "options": [
+            {
+              "text": "build",
+              "sound": "./assests/sounds/qasounds/build.mp3"
+            },
+            {
+              "text": "suit",
+              "sound": "./assests/sounds/qasounds/suit.mp3"
+            },
+            {
+              "text": "bulb",
+              "sound": "./assests/sounds/qasounds/bulb.mp3"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 13,
+          "question": "Which word has a long \"u\" sound?",
+          "options": [
+            {
+              "text": "flutter",
+              "sound": "./assests/sounds/qasounds/flutter.mp3"
+            },
+            {
+              "text": "flute",
+              "sound": "./assests/sounds/qasounds/flute.mp3"
+            },
+            {
+              "text": "fun",
+              "sound": "./assests/sounds/qasounds/fun.mp3"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 14,
+          "question": "Which word contains a long \"i\" sound using \"igh\"?",
+          "options": [
+            {
+              "text": "highlight",
+              "default": "Option1",
+              "sound": "./assests/sounds/qasounds/highlight.mp3"
+            },
+            {
+              "text": "hunter",
+              "default": "Option2",
+              "sound": "./assests/sounds/qasounds/hunter.mp3"
+            },
+            {
+              "text": "history",
+              "default": "Option3",
+              "sound": "./assests/sounds/qasounds/history.mp3"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 15,
+          "question": "Which word uses \"ind\" to make a long \"i\" sound?",
+          "options": [
+            {
+              "text": "India",
+              "sound": "./assests/sounds/qasounds/india.mp3"
+            },
+            {
+              "text": "remind",
+              "sound": "./assests/sounds/qasounds/remind.mp3"
+            },
+            {
+              "text": "Indoor",
+              "sound": "./assests/sounds/qasounds/indoor.mp3"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+      
+    },
+    {
+      "heading": "Diphthongs",
+      "questions": [
+        {
+          "questionNo": 16,
+          "question": "Which word includes a diphthong?",
+          "options": [
+            {
+              "text": "cookie",
+              "sound": "./assests/sounds/qasounds/cookie.mp3"
+            },
+            {
+              "text": "water",
+              "sound": "./assests/sounds/qasounds/water.mp3"
+            },
+            {
+              "text": "buyer",
+              "sound": "./assests/sounds/qasounds/buyer.mp3"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 17,
+          "question": "Which word includes a diphthong?",
+          "options": [
+            {
+              "text": "handpick",
+              "sound": "./assests/sounds/qasounds/handpick.mp3"
+            },
+            {
+              "text": "voyager",
+              "sound": "./assests/sounds/qasounds/voyager.mp3"
+            },
+            {
+              "text": "stroke",
+              "sound": "./assests/sounds/qasounds/stroke.mp3"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 18,
+          "question": "Hear the word and identify the diphthong:",
+          "questionSound": "./assests/sounds/qasounds/outlet.mp3",
+          "options": [
+            {
+              "text": "ai"
+            },
+            {
+              "text": "oy"
+            },
+            {
+              "text": "ou"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 19,
+          "question": "Which word has the \"oi\" diphthong?",
+          "options": [
+            {
+              "text": "exploit",
+              "default": "Option1",
+              "sound": "./assests/sounds/qasounds/exploit.mp3"
+            },
+            {
+              "text": "stain",
+              "default": "Option2",
+              "sound": "./assests/sounds/qasounds/stain.mp3"
+            },
+            {
+              "text": "house",
+              "default": "Option3",
+              "sound": "./assests/sounds/qasounds/house.mp3"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 20,
+          "question": "Hear the word and identify the diphthong:",
+          "questionSound": "./assests/sounds/qasounds/crown.mp3",
+          "options": [
+            {
+              "text": "oi"
+            },
+            {
+              "text": "oy"
+            },
+            {
+              "text": "ow"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+      
+    },
+    {
+      "heading": "Digraphs",
+      "questions": [
+        {
+          "questionNo": 21,
+          "question": "Identify the word with the vowel digraph \"ea\".",
+          "options": [
+            {
+              "text": "last",
+              "default": "Option1",
+              "sound": "./assests/sounds/qasounds/last.mp3"
+            },
+            {
+              "text": "least",
+              "default": "Option2",
+              "sound": "./assests/sounds/qasounds/least.mp3"
+            },
+            {
+              "text": "lost",
+              "default": "Option3",
+              "sound": "./assests/sounds/qasounds/lost.mp3"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 22,
+          "question": "Choose the word with the consonant digraph \"ph\".",
+          "options": [
+            {
+              "text": "telephonic",
+              "default": "Option1",
+              "sound": "./assests/sounds/qasounds/telephonic.mp3"
+            },
+            {
+              "text": "stolen",
+              "default": "Option2",
+              "sound": "./assests/sounds/qasounds/stolen.mp3"
+            },
+            {
+              "text": "pompous",
+              "default": "Option3",
+              "sound": "./assests/sounds/qasounds/pompous.mp3"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 23,
+          "question": "Which of these contains the consonant digraph \"ck\"?",
+          "options": [
+            {
+              "text": "banker",
+              "default": "Option1",
+              "sound": "./assests/sounds/qasounds/banker.mp3"
+            },
+            {
+              "text": "baking",
+              "default": "Option2",
+              "sound": "./assests/sounds/qasounds/baking.mp3"
+            },
+            {
+              "text": "stack",
+              "default": "Option3",
+              "sound": "./assests/sounds/qasounds/stack.mp3"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 24,
+          "question": "Which of the following words has the consonant digraph \"sh\"?",
+          "options": [
+            {
+              "text": "park",
+              "default": "Option1",
+              "sound": "./assests/sounds/qasounds/park.mp3"
+            },
+            {
+              "text": "shark",
+              "default": "Option2",
+              "sound": "./assests/sounds/qasounds/shark.mp3"
+            },
+            {
+              "text": "bark",
+              "default": "Option3",
+              "sound": "./assests/sounds/qasounds/bark.mp3"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 25,
+          "question": "Which word has the vowel digraph \"ue\"?",
+          "options": [
+            {
+              "text": "blue",
+              "default": "Option1",
+              "sound": "./assests/sounds/qasounds/blue.mp3"
+            },
+            {
+              "text": "blurred",
+              "default": "Option2",
+              "sound": "./assests/sounds/qasounds/blurred.mp3"
+            },
+            {
+              "text": "bloat",
+              "default": "Option3",
+              "sound": "./assests/sounds/qasounds/bloat.mp3"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+      
+    },
+    {
+      "heading": "C, Q, K Sound and spellings",
+      "questions": [
+        {
+          "questionNo": 26,
+          "question": "Which word uses QU but sounds like /k/",
+          "questionSound": "./assests/sounds/qasounds/k.mp3",
+          "options": [
+            {
+              "text": "Quest",
+              "sound": "./assests/sounds/qasounds/quest.mp3"
+            },
+            {
+              "text": "Question",
+              "sound": "./assests/sounds/qasounds/question.mp3"
+            },
+            {
+              "text": "Unique",
+              "sound": "./assests/sounds/qasounds/unique.mp3"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 27,
+          "question": "Which word has the hard C sound like (/k)",
+          "questionSound": "./assests/sounds/qasounds/k.mp3",
+          "options": [
+            {
+              "text": "Cycle",
+              "sound": "./assests/sounds/qasounds/cycle.mp3"
+            },
+            {
+              "text": "Celebration",
+              "sound": "./assests/sounds/qasounds/celebration.mp3"
+            },
+            {
+              "text": "Calling",
+              "sound": "./assests/sounds/qasounds/calling.mp3"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 28,
+          "question": "Which word uses K correctly after a long vowel sound?",
+          "options": [
+            {
+              "text": "Hike",
+              "sound": "./assests/sounds/qasounds/hike.mp3"
+            },
+            {
+              "text": "Stack",
+              "sound": "./assests/sounds/qasounds/stack.mp3"
+            },
+            {
+              "text": "Tick",
+              "sound": "./assests/sounds/qasounds/tick.mp3"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 29,
+          "question": "Which word has a hard \"c\" (/k/) followed by a consonant?",
+          "questionSound": "./assests/sounds/qasounds/k.mp3",
+          "options": [
+            {
+              "text": "craving",
+              "sound": "./assests/sounds/qasounds/craving.mp3"
+            },
+            {
+              "text": "cereal",
+              "sound": "./assests/sounds/qasounds/cereal.mp3"
+            },
+            {
+              "text": "ceiling",
+              "sound": "./assests/sounds/qasounds/ceiling.mp3"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 30,
+          "question": "Which word has \"c\" making the soft /s/ sound before an \"i\"?",
+          "options": [
+            {
+              "text": "circuit",
+              "default": "Option1",
+              "sound": "./assests/sounds/qasounds/circuit.mp3"
+            },
+            {
+              "text": "closet",
+              "default": "Option2",
+              "sound": "./assests/sounds/qasounds/closet.mp3"
+            },
+            {
+              "text": "cart",
+              "default": "Option3",
+              "sound": "./assests/sounds/qasounds/cart.mp3"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+      
+    },
+    {
+      "heading": "Word meaning and idioms",
+      "questions": [
+  {
+    "questionNo": 31,
+    "question": "Which sentence correctly uses the idiom make up for lost time?",
+    "options": [
+      { "text": "After missing a week of practice, the team trained longer to make up for lost time." },
+      { "text": "After missing a week of practice, the team slept to make up for lost time." },
+      { "text": "After missing a week of practice, the team ignored the schedule to make up for lost time." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 32,
+    "question": "Choose the correct sentence using peculiar.",
+    "options": [
+      { "text": "The cat had a peculiar way of walking, like it was dancing." },
+      { "text": "The cat had a peculiar fur that was shiny." },
+      { "text": "The cat peculiar jumped over the fence." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 33,
+    "question": "Which sentence correctly uses the idiom on cloud nine?",
+    "options": [
+      { "text": "He was on cloud nine because it was raining." },
+      { "text": "He was on cloud nine after scoring the winning goal." },
+      { "text": "He was on cloud nine while cleaning his room." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 34,
+    "question": "Which sentence correctly uses the word slumber?",
+    "options": [
+      { "text": "The cat slumbered to the market to buy food." },
+      { "text": "The cat slumbered quickly to chase a mouse." },
+      { "text": "The cat fell into a deep slumber by the fireplace." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 35,
+    "question": "What does the word pirouette mean?",
+    "options": [
+      { "text": "A type of jump in dancing" },
+      { "text": "A graceful spin or turn on one foot" },
+      { "text": "A slow walk across the stage" }
+    ],
+    "answer": 1
+  }
+]
+
+      
+    }
+  ]
+}
